@@ -1,0 +1,27 @@
+services:
+  bark:
+    image: finab/bark-server:v2.4.0
+    container_name: bark
+    restart: unless-stopped
+    ports:
+      - "18084:8080"
+    user: "1000:1000"
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - |
+        exec /usr/local/bin/bark-server
+    environment:
+      - "TZ=Asia/Shanghai"
+    volumes:
+      - "/Volume1/DockerAppData/bark/data:/data"
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1:8080/ping || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+
+x-app-meta:
+  web:
+    port: 18084
+    protocol: http

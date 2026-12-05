@@ -1,0 +1,181 @@
+[zh-cn]
+name = "Bark"
+auth = "明日晴"
+descript = "面向 TOS 7 的 iOS 推送服务。"
+release_note = "2.4.0-1：TOS Docker 正式版。"
+important = "MIT，源码：https://github.com/Finb/bark-server。 在 Web UI/客户端配置设备 key；无默认管理员密码。"
+
+[zh-hk]
+name = "Bark"
+auth = "明日晴"
+descript = "面向 TOS 7 的 iOS 推送服务。"
+release_note = "2.4.0-1：TOS Docker 正式版。"
+important = "MIT，源码：https://github.com/Finb/bark-server。 在 Web UI/客户端配置设备 key；无默认管理员密码。"
+
+[en-us]
+name = "Bark"
+auth = "明日晴"
+descript = "iOS push notification server for TOS 7."
+release_note = "2.4.0-1: TOS Docker release."
+important = "MIT source: https://github.com/Finb/bark-server. Configure device keys in the web UI/client; no default admin password."
+
+[ko-kr]
+name = "Bark"
+auth = "明日晴"
+descript = "iOS push notification server for TOS 7."
+release_note = "2.4.0-1: TOS Docker release."
+important = "MIT source: https://github.com/Finb/bark-server. Configure device keys in the web UI/client; no default admin password."
+
+[ja-jp]
+name = "Bark"
+auth = "明日晴"
+descript = "iOS push notification server for TOS 7."
+release_note = "2.4.0-1: TOS Docker release."
+important = "MIT source: https://github.com/Finb/bark-server. Configure device keys in the web UI/client; no default admin password."
+
+[de-de]
+name = "Bark"
+auth = "明日晴"
+descript = "iOS push notification server for TOS 7."
+release_note = "2.4.0-1: TOS Docker release."
+important = "MIT source: https://github.com/Finb/bark-server. Configure device keys in the web UI/client; no default admin password."
+
+[fr-fr]
+name = "Bark"
+auth = "明日晴"
+descript = "iOS push notification server for TOS 7."
+release_note = "2.4.0-1: TOS Docker release."
+important = "MIT source: https://github.com/Finb/bark-server. Configure device keys in the web UI/client; no default admin password."
+
+[it-it]
+name = "Bark"
+auth = "明日晴"
+descript = "iOS push notification server for TOS 7."
+release_note = "2.4.0-1: TOS Docker release."
+important = "MIT source: https://github.com/Finb/bark-server. Configure device keys in the web UI/client; no default admin password."
+
+[es-es]
+name = "Bark"
+auth = "明日晴"
+descript = "iOS push notification server for TOS 7."
+release_note = "2.4.0-1: TOS Docker release."
+important = "MIT source: https://github.com/Finb/bark-server. Configure device keys in the web UI/client; no default admin password."
+
+[hu-hu]
+name = "Bark"
+auth = "明日晴"
+descript = "iOS push notification server for TOS 7."
+release_note = "2.4.0-1: TOS Docker release."
+important = "MIT source: https://github.com/Finb/bark-server. Configure device keys in the web UI/client; no default admin password."
+
+[pl-pl]
+name = "Bark"
+auth = "明日晴"
+descript = "iOS push notification server for TOS 7."
+release_note = "2.4.0-1: TOS Docker release."
+important = "MIT source: https://github.com/Finb/bark-server. Configure device keys in the web UI/client; no default admin password."
+
+[tr-tr]
+name = "Bark"
+auth = "明日晴"
+descript = "iOS push notification server for TOS 7."
+release_note = "2.4.0-1: TOS Docker release."
+important = "MIT source: https://github.com/Finb/bark-server. Configure device keys in the web UI/client; no default admin password."
+
+[ru-ru]
+name = "Bark"
+auth = "明日晴"
+descript = "iOS push notification server for TOS 7."
+release_note = "2.4.0-1: TOS Docker release."
+important = "MIT source: https://github.com/Finb/bark-server. Configure device keys in the web UI/client; no default admin password."
+
+[pt-pt]
+name = "Bark"
+auth = "明日晴"
+descript = "iOS push notification server for TOS 7."
+release_note = "2.4.0-1: TOS Docker release."
+important = "MIT source: https://github.com/Finb/bark-server. Configure device keys in the web UI/client; no default admin password."
+
+[cs-cz]
+name = "Bark"
+auth = "明日晴"
+descript = "iOS push notification server for TOS 7."
+release_note = "2.4.0-1: TOS Docker release."
+important = "MIT source: https://github.com/Finb/bark-server. Configure device keys in the web UI/client; no default admin password."
+
+[da-dk]
+name = "Bark"
+auth = "明日晴"
+descript = "iOS push notification server for TOS 7."
+release_note = "2.4.0-1: TOS Docker release."
+important = "MIT source: https://github.com/Finb/bark-server. Configure device keys in the web UI/client; no default admin password."
+
+[nl-nl]
+name = "Bark"
+auth = "明日晴"
+descript = "iOS push notification server for TOS 7."
+release_note = "2.4.0-1: TOS Docker release."
+important = "MIT source: https://github.com/Finb/bark-server. Configure device keys in the web UI/client; no default admin password."
+
+[nb-no]
+name = "Bark"
+auth = "明日晴"
+descript = "iOS push notification server for TOS 7."
+release_note = "2.4.0-1: TOS Docker release."
+important = "MIT source: https://github.com/Finb/bark-server. Configure device keys in the web UI/client; no default admin password."
+
+[sv-se]
+name = "Bark"
+auth = "明日晴"
+descript = "iOS push notification server for TOS 7."
+release_note = "2.4.0-1: TOS Docker release."
+important = "MIT source: https://github.com/Finb/bark-server. Configure device keys in the web UI/client; no default admin password."
+
+[el-gr]
+name = "Bark"
+auth = "明日晴"
+descript = "iOS push notification server for TOS 7."
+release_note = "2.4.0-1: TOS Docker release."
+important = "MIT source: https://github.com/Finb/bark-server. Configure device keys in the web UI/client; no default admin password."
+
+[ro-ro]
+name = "Bark"
+auth = "明日晴"
+descript = "iOS push notification server for TOS 7."
+release_note = "2.4.0-1: TOS Docker release."
+important = "MIT source: https://github.com/Finb/bark-server. Configure device keys in the web UI/client; no default admin password."
+
+[th-th]
+name = "Bark"
+auth = "明日晴"
+descript = "iOS push notification server for TOS 7."
+release_note = "2.4.0-1: TOS Docker release."
+important = "MIT source: https://github.com/Finb/bark-server. Configure device keys in the web UI/client; no default admin password."
+
+[vi-vn]
+name = "Bark"
+auth = "明日晴"
+descript = "iOS push notification server for TOS 7."
+release_note = "2.4.0-1: TOS Docker release."
+important = "MIT source: https://github.com/Finb/bark-server. Configure device keys in the web UI/client; no default admin password."
+
+[id-id]
+name = "Bark"
+auth = "明日晴"
+descript = "iOS push notification server for TOS 7."
+release_note = "2.4.0-1: TOS Docker release."
+important = "MIT source: https://github.com/Finb/bark-server. Configure device keys in the web UI/client; no default admin password."
+
+[ar-sa]
+name = "Bark"
+auth = "明日晴"
+descript = "iOS push notification server for TOS 7."
+release_note = "2.4.0-1: TOS Docker release."
+important = "MIT source: https://github.com/Finb/bark-server. Configure device keys in the web UI/client; no default admin password."
+
+[he-il]
+name = "Bark"
+auth = "明日晴"
+descript = "iOS push notification server for TOS 7."
+release_note = "2.4.0-1: TOS Docker release."
+important = "MIT source: https://github.com/Finb/bark-server. Configure device keys in the web UI/client; no default admin password."
