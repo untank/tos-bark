@@ -1,6 +1,6 @@
 # Bark for TOS 7 · Docker application
 
-TOS 7 Docker application package for Bark (package version `2.4.0-1`).
+TOS 7 Docker application package for Bark (package version `2.4.0-2`).
 App Center installs it through DockerEngine and runs the upstream `finab/bark-server:v2.4.0` image.
 
 ## Package
